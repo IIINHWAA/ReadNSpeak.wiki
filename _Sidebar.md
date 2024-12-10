@@ -8,3 +8,6 @@
 - ERD
 - API
 - Design
+
+# Rules
+- 컨벤션
