@@ -10,4 +10,4 @@
 - Design
 
 # Rules
-- 컨벤션
+- [컨벤션](https://github.com/IIINHWAA/ReadNSpeak/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
